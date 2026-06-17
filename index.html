@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MasterLimp Região dos Lagos | Higienização de Estofados</title>
+<meta name="description" content="Higienização profissional de sofás, colchões, poltronas e estofados em Rio das Ostras e Região dos Lagos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;line-height:1.6;color:#333;overflow-x:hidden}
+:root{--azul-claro:#e8f4f8;--azul-medio:#b8e0f0;--azul-escuro:#1e6f9e;--azul-hero:#1565a0;--verde:#1a5f2a;--verde-claro:#2d8a4e;--verde-escuro:#0d3b1e;--verde-d:#a8e6cf}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;overflow:hidden;padding:2rem;background:linear-gradient(135deg,var(--azul-hero) 0%,var(--verde-escuro) 100%)}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,rgba(168,230,207,.1) 0%,transparent 50%),radial-gradient(circle at 70% 80%,rgba(30,111,158,.2) 0%,transparent 50%);z-index:1}
+.hero::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,.03) 1px,transparent 1px);background-size:50px 50px;animation:bgM 20s linear infinite;z-index:2}
+@keyframes bgM{0%{transform:translate(0,0)}100%{transform:translate(50px,50px)}}
+.hero-content{position:relative;z-index:3;max-width:800px}
+.hero-logo{font-size:1.1rem;font-weight:300;letter-spacing:4px;text-transform:uppercase;margin-bottom:1rem;color:var(--verde-d);opacity:.9}
+.hero h1{font-size:3.2rem;font-weight:800;margin-bottom:1rem;text-shadow:2px 2px 4px rgba(0,0,0,.3);line-height:1.2}
+.hero h1 span{color:var(--verde-d)}
+.hero .subtitle{font-size:1.3rem;max-width:700px;margin:0 auto 2rem;opacity:.95;font-weight:300}
+.btn-wa{background:#25D366;color:#fff;padding:20px 45px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1.2rem;display:inline-block;transition:transform .3s,box-shadow .3s;box-shadow:0 4px 20px rgba(37,211,102,.4)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(37,211,102,.6)}
+.pulse{animation:pu 2s infinite}@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.response-time{margin-top:1rem;font-size:.95rem;opacity:.8}
+.badges{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem}
+.badges span{background:rgba(255,255,255,.15);padding:10px 20px;border-radius:25px;font-size:.9rem;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2)}
+.servicos{padding:4rem 2rem;max-width:1200px;margin:0 auto;background:var(--azul-claro)}
+h2{font-size:2.2rem;text-align:center;margin-bottom:.5rem;color:var(--verde);font-weight:700}
+.section-subtitle{text-align:center;color:#666;font-size:1rem;margin-bottom:2.5rem}
+.servicos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.servico-card{background:#fff;border-radius:16px;padding:2rem;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.06);transition:transform .3s,box-shadow .3s;border:1px solid var(--azul-medio);border-top:4px solid var(--verde)}
+.servico-card:hover{transform:translateY(-8px);box-shadow:0 12px 35px rgba(0,0,0,.12);border-top-color:var(--verde-claro)}
+.servico-card .icon{font-size:3rem;margin-bottom:.8rem}
+.servico-card h3{font-size:1.2rem;color:var(--verde);margin-bottom:.6rem;font-weight:600}
+.servico-card p{color:#666;margin-bottom:1.2rem;font-size:.9rem}
+.btn-s{display:inline-block;background:var(--verde);color:#fff;padding:10px 24px;border-radius:25px;text-decoration:none;font-weight:600;transition:background .3s,transform .3s;font-size:.9rem}
+.btn-s:hover{background:var(--verde-escuro);transform:scale(1.05)}
+.antes-depois{padding:4rem 2rem;max-width:1200px;margin:0 auto;background:#fff}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;margin:2rem 0}
+.comparacao{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 25px rgba(0,0,0,.1);border:2px solid var(--azul-medio)}
+.antes,.depois{position:relative;overflow:hidden}
+.antes .label,.depois .label{position:absolute;top:12px;left:12px;color:#fff;padding:5px 15px;border-radius:20px;font-weight:700;font-size:.75rem;z-index:10;letter-spacing:1px}
+.antes .label{background:#dc3545}.depois .label{background:var(--verde)}
+.comparacao img{width:100%;height:240px;object-fit:cover;display:block}
+.antes img{filter:grayscale(30%) brightness(.8)}
+.cta-center{text-align:center;margin-top:2.5rem}
+.alertas{background:linear-gradient(180deg,var(--azul-claro) 0%,var(--azul-medio) 100%);padding:4rem 2rem}
+.alertas-container{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.alerta-card{background:#fff;border-radius:16px;padding:1.8rem;box-shadow:0 4px 15px rgba(0,0,0,.06);border-left:5px solid;transition:transform .3s;border-top:3px solid var(--azul-medio)}
+.alerta-card:hover{transform:translateY(-5px);border-top-color:var(--verde)}
+.alerta-card.danger{border-left-color:#dc3545}.alerta-card.warning{border-left-color:#ffc107}.alerta-card.info{border-left-color:var(--azul-escuro)}.alerta-card.success{border-left-color:var(--verde)}
+.alerta-icon{font-size:2.5rem;margin-bottom:.8rem}
+.alerta-card h3{font-size:1.2rem;color:var(--verde);margin-bottom:.6rem;font-weight:600}
+.alerta-card p{color:#666;line-height:1.6;font-size:.9rem}
+.alerta-stat{margin-top:1rem;padding:.8rem;background:var(--azul-claro);border-radius:10px;font-weight:600;font-size:.85rem;color:var(--verde);border-left:3px solid var(--verde)}
+.depoimentos{padding:4rem 2rem;max-width:1200px;margin:0 auto;background:var(--azul-claro)}
+.depoimentos-carousel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.depoimento{background:#fff;padding:1.8rem;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.06);border-top:4px solid var(--verde);transition:transform .3s;border-left:3px solid var(--azul-medio)}
+.depoimento:hover{transform:translateY(-5px);border-left-color:var(--verde)}
+.stars{color:#ffc107;font-size:1.1rem;margin-bottom:.8rem}
+.depoimento p{font-style:italic;color:#555;margin-bottom:1.2rem;line-height:1.6;font-size:.9rem}
+.cliente{display:flex;align-items:center;gap:.8rem}
+.avatar{font-size:2rem;width:45px;height:45px;display:flex;align-items:center;justify-content:center;background:var(--azul-medio);border-radius:50%}
+.cliente .info strong{display:block;color:var(--verde);font-weight:600;font-size:.95rem}
+.cliente .info span{font-size:.8rem;color:#888}
+.processo{padding:4rem 2rem;max-width:1200px;margin:0 auto;background:#fff}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;max-width:900px;margin:0 auto}
+.passo{text-align:center;padding:1.8rem;background:#fff;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.06);transition:transform .3s;border:2px solid var(--azul-medio);border-bottom:4px solid var(--verde)}
+.passo:hover{transform:translateY(-5px);border-bottom-color:var(--verde-claro)}
+.passo .numero{width:60px;height:60px;background:linear-gradient(135deg,var(--verde),var(--verde-claro));color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:700;margin:0 auto 1.2rem;box-shadow:0 4px 12px rgba(26,95,42,.3)}
+.passo h3{font-size:1.1rem;color:var(--verde);margin-bottom:.6rem;font-weight:600}
+.passo p{color:#666;font-size:.9rem;line-height:1.5}
+.localizacao{padding:4rem 2rem;max-width:1200px;margin:0 auto;background:var(--azul-claro)}
+.mapa-area{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.area-principal{background:linear-gradient(135deg,var(--verde),var(--verde-escuro));color:#fff;padding:2rem;border-radius:16px;box-shadow:0 6px 25px rgba(26,95,42,.2)}
+.area-principal .pin{font-size:2.5rem;margin-bottom:.8rem}
+.area-principal h3{font-size:1.3rem;margin-bottom:.8rem;font-weight:600}
+.area-principal ul{list-style:none;margin-top:.8rem}
+.area-principal li{padding:.3rem 0;font-size:.9rem}
+.area-vizinha{background:#fff;padding:2rem;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.06);border:2px solid var(--azul-medio);border-top:4px solid var(--verde)}
+.area-vizinha h3{color:var(--verde);margin-bottom:.8rem;font-size:1.2rem}
+.cidades{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.cidade{background:var(--azul-claro);padding:6px 14px;border-radius:20px;font-size:.85rem;color:var(--azul-escuro);font-weight:500;transition:background .3s,color .3s;border:1px solid var(--azul-medio)}
+.cidade:hover{background:var(--verde);color:#fff;border-color:var(--verde)}
+.obs{margin-top:1.2rem;color:#888;font-size:.8rem;font-style:italic}
+.footer{background:var(--azul-escuro);color:#fff;padding:3rem 2rem 1rem}
+.footer-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;align-items:start}
+.footer-brand h3{font-size:1.3rem;margin-bottom:.8rem;color:var(--verde-d)}
+.footer-brand p{color:#aaa;font-size:.9rem;line-height:1.6}
+.footer-contato h4{margin-bottom:1.2rem;color:#25D366;font-size:1.1rem}
+.contato-link{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-bottom:.8rem;transition:color .3s;font-size:.9rem}
+.contato-link:hover{color:var(--verde-d)}
+.contato-link .icon{font-size:1.2rem}
+.horario{margin-top:1.2rem;color:#aaa;font-size:.85rem}
+.footer-cta{text-align:center}
+.btn-wa-lg{display:block;background:#25D366;color:#fff;text-align:center;padding:16px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1rem;transition:transform .3s,box-shadow .3s;box-shadow:0 4px 15px rgba(37,211,102,.3)}
+.btn-wa-lg:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(37,211,102,.5)}
+.garantia{text-align:center;margin-top:.8rem;color:#aaa;font-size:.85rem}
+.footer-bottom{max-width:1200px;margin:2.5rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1);text-align:center;color:#888;font-size:.8rem}
+.footer-bottom p{margin-bottom:.4rem}
+.wa-float{position:fixed;bottom:25px;right:25px;background:#25D366;color:#fff;padding:14px 24px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:8px;z-index:1000;transition:all .3s;box-shadow:0 4px 15px rgba(37,211,102,.4);animation:pu 2s infinite}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 6px 25px rgba(37,211,102,.6)}
+.wa-icon{font-size:1.4rem}
+html{scroll-behavior:smooth}
+.navbar{position:fixed;top:0;left:0;right:0;background:rgba(30,111,158,.95);backdrop-filter:blur(10px);z-index:999;padding:.8rem 2rem;display:flex;justify-content:space-between;align-items:center}
+.navbar-logo{color:#fff;font-weight:700;font-size:1.1rem;text-decoration:none}
+.navbar-logo span{color:var(--verde-d)}
+.navbar-links{display:flex;gap:1.5rem}
+.navbar-links a{color:#fff;text-decoration:none;font-size:.85rem;font-weight:500;transition:color .3s}
+.navbar-links a:hover{color:var(--verde-d)}
+.navbar-cta{background:#25D366;color:#fff;padding:6px 16px;border-radius:25px;text-decoration:none;font-weight:600;font-size:.85rem;transition:transform .3s}
+.navbar-cta:hover{transform:scale(1.05)}
+@media(max-width:768px){
+.hero h1{font-size:1.8rem}.hero .subtitle{font-size:1rem}
+h2{font-size:1.6rem}.mapa-area{grid-template-columns:1fr}.footer-content{grid-template-columns:1fr;text-align:center;gap:1.5rem}
+.comparacao{grid-template-columns:1fr}.wa-float{padding:12px 18px;font-size:.85rem}.wa-float .wa-text{display:none}
+.galeria{grid-template-columns:1fr}.passos{grid-template-columns:1fr}.servicos-grid{grid-template-columns:1fr}
+.alertas-container{grid-template-columns:1fr}.depoimentos-carousel{grid-template-columns:1fr}
+.badges{flex-direction:column;align-items:center}.badges span{width:100%;max-width:280px}
+.navbar-links{display:none}.navbar{padding:.8rem 1rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+<a href="#" class="navbar-logo">MasterLimp <span>Região dos Lagos</span></a>
+<div class="navbar-links">
+<a href="#servicos">Serviços</a>
+<a href="#resultados">Resultados</a>
+<a href="#alertas">Saúde</a>
+<a href="#depoimentos">Depoimentos</a>
+<a href="#localizacao">Localização</a>
+</div>
+<a href="https://wa.me/5522998228958" class="navbar-cta">WhatsApp</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<div class="hero-logo">MasterLimp Região dos Lagos</div>
+<h1>Sofás, Colchões & Estofados <span>Limpos como Novos!</span></h1>
+<p class="subtitle">Higienização profissional com tecnologia de extração a vapor. Elimina ácaros, bactérias, fungos e odores persistentes.</p>
+<div class="cta-hero">
+<a href="https://wa.me/5522998228958?text=Olá! Vi o site da MasterLimp e quero um orçamento." class="btn-wa pulse">📱 Chamar no WhatsApp</a>
+<p class="response-time">⚡ Resposta em até 5 minutos</p>
+</div>
+<div class="badges">
+<span>✅ Atendimento em Rio das Ostras</span>
+<span>✅ Região dos Lagos</span>
+<span>✅ Orçamento Grátis</span>
+</div>
+</div>
+</section>
+
+<section class="servicos" id="servicos">
+<h2>🔧 Nossos Serviços</h2>
+<p class="section-subtitle">Tecnologia de ponta para cuidar do que você ama</p>
+<div class="servicos-grid">
+<div class="servico-card">
+<div class="icon">🛋️</div>
+<h3>Higienização de Sofás</h3>
+<p>Extração profunda de sujeira, ácaros e odores. Todos os tipos de tecido e couro.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero higienizar meu sofá." class="btn-s">Solicitar Orçamento</a>
+</div>
+<div class="servico-card">
+<div class="icon">🛏️</div>
+<h3>Higienização de Colchões</h3>
+<p>Eliminação de ácaros, fungos e manchas. Sua família dorme mais saudável.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero higienizar meu colchão." class="btn-s">Solicitar Orçamento</a>
+</div>
+<div class="servico-card">
+<div class="icon">🪑</div>
+<h3>Poltronas & Cadeiras</h3>
+<p>Restauração de estofados de escritório, sala de jantar e áreas de espera.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero higienizar minhas poltronas." class="btn-s">Solicitar Orçamento</a>
+</div>
+<div class="servico-card">
+<div class="icon">🧼</div>
+<h3>Impermeabilização</h3>
+<p>Proteção preventiva contra líquidos, manchas e desgaste do tecido.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero impermeabilizar meus estofados." class="btn-s">Solicitar Orçamento</a>
+</div>
+<div class="servico-card">
+<div class="icon">🏠</div>
+<h3>Tapetes & Carpetes</h3>
+<p>Lavagem profunda que remove alérgenos e devolve a cor original.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero limpar meus tapetes." class="btn-s">Solicitar Orçamento</a>
+</div>
+<div class="servico-card">
+<div class="icon">🚗</div>
+<h3>Higienização de Carros</h3>
+<p>Bancos, teto e carpete do veículo livres de bactérias e odores.</p>
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero higienizar meu carro." class="btn-s">Solicitar Orçamento</a>
+</div>
+</div>
+</section>
+
+<section class="antes-depois" id="resultados">
+<h2>📸 Antes & Depois — Resultados Reais</h2>
+<p class="section-subtitle">Veja a diferença que a higienização profissional da MasterLimp faz</p>
+<div class="galeria">
+<div class="comparacao">
+<div class="antes"><span class="label">ANTES</span><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&h=350&fit=crop&q=80&sat=-50&contrast=1.2" alt="Sofá sujo"></div>
+<div class="depois"><span class="label">DEPOIS</span><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&h=350&fit=crop&q=80" alt="Sofá limpo"></div>
+</div>
+<div class="comparacao">
+<div class="antes"><span class="label">ANTES</span><img src="https://images.unsplash.com/photo-1505693416388-b0346efee535?w=500&h=350&fit=crop&q=80&sat=-50&contrast=1.2" alt="Colchão sujo"></div>
+<div class="depois"><span class="label">DEPOIS</span><img src="https://images.unsplash.com/photo-1505693416388-b0346efee535?w=500&h=350&fit=crop&q=80" alt="Colchão limpo"></div>
+</div>
+<div class="comparacao">
+<div class="antes"><span class="label">ANTES</span><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=350&fit=crop&q=80&sat=-50&contrast=1.2" alt="Poltrona suja"></div>
+<div class="depois"><span class="label">DEPOIS</span><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&h=350&fit=crop&q=80" alt="Poltrona limpa"></div>
+</div>
+</div>
+<div class="cta-center">
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero meu sofá assim!" class="btn-wa">Quero meu sofá assim! 🚀</a>
+</div>
+</section>
+
+<section class="alertas" id="alertas">
+<h2>⚠️ Por que Higienizar seus Estofados?</h2>
+<p class="section-subtitle">Sua saúde e a da sua família estão em jogo</p>
+<div class="alertas-container">
+<div class="alerta-card danger">
+<div class="alerta-icon">🦠</div>
+<h3>Ácaros & Alérgenos</h3>
+<p>Um sofá pode abrigar até <strong>2 milhões de ácaros</strong>. Causam alergias, asma, rinite e dermatites.</p>
+<div class="alerta-stat">90% dos ácaros vivem em estofados</div>
+</div>
+<div class="alerta-card warning">
+<div class="alerta-icon">🧫</div>
+<h3>Bactérias & Fungos</h3>
+<p>Estofados úmidos são criadouros de fungos como <em>Aspergillus</em> e bactérias como <em>Staphylococcus</em>.</p>
+<div class="alerta-stat">Um colchão pode ter 10x mais bactérias que um vaso sanitário</div>
+</div>
+<div class="alerta-card info">
+<div class="alerta-icon">👶</div>
+<h3>Risco para Crianças</h3>
+<p>Crianças passam horas no sofá e no colchão. A exposição constante a alérgenos afeta o desenvolvimento.</p>
+<div class="alerta-stat">Crianças respiram 2x mais ar por kg de peso que adultos</div>
+</div>
+<div class="alerta-card danger">
+<div class="alerta-icon">🐕</div>
+<h3>Pelo de Animais & Odores</h3>
+<p>Pelos de pets acumulam-se profundamente no tecido, causando odores e atraindo mais sujeira.</p>
+<div class="alerta-stat">A limpeza caseira remove apenas 30% da sujeira</div>
+</div>
+<div class="alerta-card warning">
+<div class="alerta-icon">🫁</div>
+<h3>Qualidade do Ar</h3>
+<p>Cada vez que você se senta, poeira e ácaros são lançados no ar. A qualidade do ar indoor pode ser 5x pior que o externo.</p>
+<div class="alerta-stat">Estofados são o 3º maior acumulador de poluentes indoor</div>
+</div>
+<div class="alerta-card success">
+<div class="alerta-icon">✅</div>
+<h3>A Solução Profissional</h3>
+<p>A higienização da <strong>MasterLimp</strong> com extração a vapor elimina 99,9% dos ácaros e bactérias. Resultado comprovado!</p>
+<div class="alerta-stat">Recomendado: higienização a cada 6 meses</div>
+</div>
+</div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+<h2>💬 O que Nossos Clientes Dizem</h2>
+<p class="section-subtitle">Clientes satisfeitos em toda a Região dos Lagos</p>
+<div class="depoimentos-carousel">
+<div class="depoimento">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>"Meu sofá estava com manchas de café de meses. Depois da higienização da MasterLimp, parece que comprei um novo! Super recomendo."</p>
+<div class="cliente"><div class="avatar">👩</div><div class="info"><strong>Mariana Souza</strong><span>📍 Rio das Ostras — Centro</span></div></div>
+</div>
+<div class="depoimento">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>"Fiz a higienização do colchão do meu filho que tem alergia. A diferença foi imediata, ele parou de espirrar à noite!"</p>
+<div class="cliente"><div class="avatar">👨</div><div class="info"><strong>Carlos Mendes</strong><span>📍 Rio das Ostras — Costa Azul</span></div></div>
+</div>
+<div class="depoimento">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>"Profissionalismo impecável. Chegaram na hora, fizeram um trabalho perfeito nas poltronas do escritório e ainda deram dicas de manutenção."</p>
+<div class="cliente"><div class="avatar">👩‍💼</div><div class="info"><strong>Fernanda Lima</strong><span>📍 Rio das Ostras — Recanto</span></div></div>
+</div>
+<div class="depoimento">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>"Impermeabilizei o sofá novo com a MasterLimp e já salvou de vários acidentes com suco do meu cachorro. Melhor investimento!"</p>
+<div class="cliente"><div class="avatar">👨‍👩‍👧</div><div class="info"><strong>Família Oliveira</strong><span>📍 Rio das Ostras — Jardim Bela Vista</span></div></div>
+</div>
+<div class="depoimento">
+<div class="stars">⭐⭐⭐⭐⭐</div>
+<p>"Chamei a MasterLimp para higienizar o sofá da minha pousada em Búzios. O trabalho foi impecável, os hóspedes elogiaram o cheiro limpo. Já agendei a próxima!"</p>
+<div class="cliente"><div class="avatar">👨</div><div class="info"><strong>João</strong><span>📍 Búzios — Centro</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="processo" id="como-funciona">
+<h2>🔧 Como Funciona nosso Serviço</h2>
+<p class="section-subtitle">Simples, rápido e sem complicação</p>
+<div class="passos">
+<div class="passo">
+<div class="numero">1</div>
+<h3>Orçamento pelo WhatsApp</h3>
+<p>Envie fotos do seu estofado e receba um orçamento justo e sem surpresas em minutos.</p>
+</div>
+<div class="passo">
+<div class="numero">2</div>
+<h3>Agendamento Flexível</h3>
+<p>Escolha o melhor dia e horário. Atendemos de segunda a sábado, inclusive feriados.</p>
+</div>
+<div class="passo">
+<div class="numero">3</div>
+<h3>Higienização no Local</h3>
+<p>Nossos técnicos vão até você com equipamento profissional. Não precisa mover móveis!</p>
+</div>
+<div class="passo">
+<div class="numero">4</div>
+<h3>Resultado Impecável</h3>
+<p>Seu estofado limpo, seco e perfumado em poucas horas. Pronto para usar no mesmo dia!</p>
+</div>
+</div>
+</section>
+
+<section class="localizacao" id="localizacao">
+<h2>📍 Onde Atendemos</h2>
+<p class="section-subtitle">MasterLimp Região dos Lagos — Atendimento domiciliar</p>
+<div class="mapa-area">
+<div class="area-principal">
+<div class="pin">📍</div>
+<h3>Rio das Ostras — RJ</h3>
+<p>Atendimento em todas as regiões:</p>
+<ul>
+<li>✅ Centro</li>
+<li>✅ Costa Azul</li>
+<li>✅ Recanto</li>
+<li>✅ Jardim Bela Vista</li>
+<li>✅ Bosque da Praia</li>
+<li>✅ Village Rio das Ostras</li>
+<li>✅ E todos os bairros</li>
+</ul>
+</div>
+<div class="area-vizinha">
+<h3>🚗 Cidades Vizinhas — Região dos Lagos</h3>
+<div class="cidades">
+<span class="cidade">Casimiro de Abreu</span>
+<span class="cidade">Silva Jardim</span>
+<span class="cidade">Macaé</span>
+<span class="cidade">Araruama</span>
+<span class="cidade">Iguaba Grande</span>
+<span class="cidade">São Pedro da Aldeia</span>
+<span class="cidade">Cabo Frio</span>
+<span class="cidade">Búzios</span>
+<span class="cidade">Armação dos Búzios</span>
+<span class="cidade">Arraial do Cabo</span>
+</div>
+<p class="obs">*Consulte taxa de deslocamento para cidades vizinhas</p>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-content">
+<div class="footer-brand">
+<h3>🛋️ MasterLimp Região dos Lagos</h3>
+<p>Sua saúde e conforto em primeiro lugar. Higienização profissional de estofados com atendimento premium na Região dos Lagos.</p>
+</div>
+<div class="footer-contato">
+<h4>📞 Fale Conosco</h4>
+<a href="https://wa.me/5522998228958" class="contato-link"><span class="icon">💬</span><span>WhatsApp: (22) 9822-8958</span></a>
+<a href="https://instagram.com/masterlimprdl" class="contato-link" target="_blank"><span class="icon">📸</span><span>Instagram: @masterlimprdl</span></a>
+<p class="horario">🕐 Atendimento: Seg-Sáb | 8h às 18h</p>
+</div>
+<div class="footer-cta">
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero um orçamento." class="btn-wa-lg">💬 Chamar no WhatsApp Agora</a>
+<p class="garantia">✅ Orçamento Grátis • Sem Compromisso</p>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2024 MasterLimp Região dos Lagos — Rio das Ostras/RJ. Todos os direitos reservados.</p>
+<p>Região dos Lagos • Atendimento Domiciliar • Higienização Profissional</p>
+</div>
+</footer>
+
+<a href="https://wa.me/5522998228958?text=Olá MasterLimp! Quero um orçamento." class="wa-float" target="_blank">
+<span class="wa-icon">💬</span>
+<span class="wa-text">Fale Conosco</span>
+</a>
+
+</body>
+</html>
